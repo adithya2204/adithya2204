@@ -1,4 +1,4 @@
-## Hi, I'm Adithya Pothula
+## Adithya Pothula
 
 I work on **safe navigation for mobile robots**. I'm a Project Associate in the Systems and Control Lab, Department of Electrical Engineering, IIT Madras, where I build Control Barrier Function safety filters for warehouse robots. Before that I did my B.Tech in Automation and Robotics Engineering at Amrita Vishwa Vidyapeetham, Amritapuri (2022–2026).
 
